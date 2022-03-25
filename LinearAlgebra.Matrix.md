@@ -1,5 +1,3 @@
-# LinearAlgebra.Matrix
-
 `LinearAlgebra.Matrix(size, fill=0, indentity=None)`
 
 * size can be an int, a tuple, or a list:
